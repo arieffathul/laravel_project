@@ -3,27 +3,12 @@
     <div class="col-md-6">
         <div class="card mb-4">
             <div class="card-header">
-                <h3 class="card-title">Simple Full Width Table</h3>
+                <div class="d-flex justify-content-between align-items-center">
+                    <h3 class="card-title">User Table</h3>
 
-                <div class="card-tools">
-                    <ul class="pagination pagination-sm float-end">
-                        <li class="page-item">
-                            <a class="page-link" href="#">&laquo;</a>
-                        </li>
-                        <li class="page-item">
-                            <a class="page-link" href="#">1</a>
-                        </li>
-                        <li class="page-item">
-                            <a class="page-link" href="#">2</a>
-                        </li>
-                        <li class="page-item">
-                            <a class="page-link" href="#">3</a>
-                        </li>
-                        <li class="page-item">
-                            <a class="page-link" href="#">&raquo;</a>
-                        </li>
-                    </ul>
+                    <a href="{{ route('user.create') }}" class="btn btn-primary">Tambah Data</a>
                 </div>
+
             </div>
             <!-- /.card-header -->
             <div class="card-body p-0">
